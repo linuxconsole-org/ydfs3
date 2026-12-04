@@ -65,11 +65,6 @@ DOCKER=${DOCKER_CLI} run ${OPTION} --rm --security-opt seccomp=unconfined \
 
 all: Dockerfile-user iso
 
-reset:
-	rm ${HOME}/ydfs3/archpkg/* 
-	rm archpkg/* 
-	rm ${HOME}/archpkg/* 
-
 Dockerfile-user:
 	echo "FROM yledoare/ydfs-3.0" > Dockerfile-user
 	echo "USER root" >> Dockerfile-user
@@ -198,3 +193,11 @@ verbose-iso:
 	${DOCKER} -e DIBAB_VERBOSE_BUILD=YES ydfs3-userid /bin/sh -c 'cd core; make iso'
 touch:
 	${DOCKER} -e DIBAB_VERBOSE_BUILD=YES ydfs3-userid /bin/sh -c 'cd core; make touch'
+
+init:
+	rm core/packages/list-x86_64
+reset:
+	rm ${HOME}/ydfs3/archpkg/* 
+	rm archpkg/* 
+	rm ${HOME}/archpkg/* 
+

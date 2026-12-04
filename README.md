@@ -23,4 +23,11 @@ See at :
 
 * Just build a lightweight iso running
 
+> make init
 > make
+
+# Init
+
+If the archpkg folder is empty, new archpkg files are downloaded to $HOME/ydfs3/archpkg/ 
+
+To keep current state, you have to copy $HOME/ydfs3/archpkg/ in archpkg
