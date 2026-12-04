@@ -200,4 +200,5 @@ reset:
 	rm ${HOME}/ydfs3/archpkg/* 
 	rm archpkg/* 
 	rm ${HOME}/archpkg/* 
-
+update:
+	cp $(HOME)/ydfs3/archpkg/* archpkg/
